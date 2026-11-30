@@ -1,0 +1,42 @@
+{
+  "name": "sample-product-web",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Development-only product remote used to validate the shell (MF 2.0 singletons, UI5, routing). Never deployed. Real products come from the product template in their own {product}-web repositories.",
+  "type": "module",
+  "scripts": {
+    "dev": "rsbuild dev",
+    "dev:standalone": "rsbuild dev --config rsbuild.standalone.config.ts",
+    "build": "rsbuild build && rsbuild build --config rsbuild.standalone.config.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@module-federation/enhanced": "2.9.4",
+    "@tanstack/react-query": "5.108.4",
+    "@ui5/webcomponents": "2.29.0",
+    "@ui5/webcomponents-base": "2.29.0",
+    "@ui5/webcomponents-fiori": "2.29.0",
+    "@ui5/webcomponents-icons": "2.29.0",
+    "@ui5/webcomponents-react": "2.29.0",
+    "i18next": "27.2.7",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-i18next": "18.0.3",
+    "react-router-dom": "7.18.6",
+    "zod": "4.6.7",
+    "@biz2/cloudservices-ui-sdk": "file:vendor/biz2-cloudservices-ui-sdk-0.1.0.tgz",
+    "@biz2/cloudservices-contracts": "file:vendor/biz2-cloudservices-contracts-0.0.0-provisional.tgz"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@module-federation/rsbuild-plugin": "2.9.4",
+    "@rsbuild/core": "2.3.4",
+    "@rsbuild/plugin-react": "2.1.1",
+    "@types/node": "22.20.5",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "typescript": "6.0.3"
+  }
+}
